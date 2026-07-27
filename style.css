@@ -1,0 +1,25 @@
+body{
+    text-align: center;
+    font-family: Helvetica, sans-serif;
+}
+
+#myBtn{
+    margin: 0;
+    padding: 10px 15px;
+    background-color: rgb(19, 159, 206);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.25s ease;
+}
+#myBtn:hover{
+    background-color: rgb(15, 133, 173);
+}
+#myBtn:active{
+    background-color:rgb(67, 159, 190);
+}
+#result{
+    font-size: 90px;
+    height: 100px;
+    margin: 0;
+}
